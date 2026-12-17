@@ -1,5 +1,5 @@
 # STC: Multi-Modal Remote Sensing Image Registration via Subpixel Triangular Centroid
-# The JHMulti dataset constructed by us is also available on my personal homepage.
+The JHMulti dataset constructed by us is also available on my personal homepage.
 If you use this code or the JHMulti dataset, please cite our paper.
 
 @article{zhu2027stc,
